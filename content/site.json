@@ -1,0 +1,104 @@
+{
+  "name": "Sandwich City",
+  "legal_name": "Sandwich City / Olympic Imported Foods",
+  "phone": "219.661.1700",
+  "fax": "219.661.4300",
+  "address": "1441 E. Summit Plaza",
+  "city": "Crown Point",
+  "state": "Indiana",
+  "hours": [
+    {
+      "days": "Mon–Sat",
+      "time": "9:00 a.m. – 6:00 p.m."
+    }
+  ],
+  "closed_note": "Closed Sunday",
+  "announcement": "",
+  "hero_eyebrow": "Old-school deli with a twist • Crown Point, Indiana",
+  "hero_headline": "Fresh-baked bread. Premium meats. Made to order.",
+  "hero_subhead": "Gourmet sandwiches, hot paninis and homemade soups, built on French bread baked every morning.",
+  "about_intro": "Sandwich City / Olympic Imported Foods is an “Old School Deli with a Twist”: two businesses under one roof. We use premium meats and cheeses on fresh-baked French baguette bread, with fresh toppings cut daily.",
+  "about_body": "We keep it simple: premium meats and cheeses, fresh toppings, and bread baked that morning. Every sandwich is made to order, so it’s fresh when you get it.",
+  "menu_notes": [
+    "Freshly made to order on an 8″ French roll. Other breads: wheat, rye or pretzel bun. Extra meat $2.00 • Extra cheese $1.50.",
+    "Half & half: half a sandwich and a bowl of soup for $7.99 (choose Sicily, Chicago, New Yorker, Vegas, Warsaw, Wakefield, Austin or Dallas), or a half salad (Chef, Greek or House)."
+  ],
+  "sweets_text": "Homemade cookies, brownies, baklava and cheesecakes.",
+  "combo_intro": "Add chips & a pop to any sandwich for only $1 more.",
+  "chips_title": "Chips — $1.25",
+  "chips_text": "Regular Lays • BBQ Doritos • Cheddar Sun Chips",
+  "pop_title": "Pop — $1.00",
+  "pop_text": "Coke • Diet Coke • Pepsi • Diet Pepsi • Dr Pepper • Root beer • Sprite • Brisk Tea • Bottled water",
+  "catering_intro": "We do catering with party platters as well as bagged lunches for larger occasions and office lunches.",
+  "catering_offers": [
+    "Party platters",
+    "Bagged lunches",
+    "Office lunches",
+    "Delivery to local businesses, 11 a.m.–2 p.m. ($15 minimum)",
+    "Dine-in and carry-out also available"
+  ],
+  "images": {
+    "logo": "photos/logo.png",
+    "hero": "",
+    "about": "photos/about.jpg",
+    "combo": "photos/combo-1.jpg",
+    "catering": "",
+    "storefront": ""
+  },
+  "state_abbr": "IN",
+  "facebook": "https://www.facebook.com/pages/Sandwich-City/662827990414764",
+  "specials_note": "Please call for our daily soups and the sandwich of the week.",
+  "catering_packages": [
+    {
+      "title": "Bag lunches",
+      "price": "$9.49 each",
+      "detail": "10 or more. Cold cut sandwich, chips, pickle, pop and a cookie.",
+      "photo": "photos/catering-lunch-box.jpg"
+    },
+    {
+      "title": "Party platters",
+      "price": "$62.99",
+      "detail": "22–24 pieces, 8 sandwiches.",
+      "photo": "photos/catering-platter.jpg"
+    }
+  ],
+  "news": [
+    {
+      "title": "Crown Point sandwich shop serves presidential party",
+      "source": "The Times of Northwest Indiana, October 10, 2014",
+      "url": "http://www.nwitimes.com/business/local/crown-point-sandwich-shop-serves-presidential-party/article_6dc23ba2-1442-5757-aadc-e757ad6cbcd8.html"
+    },
+    {
+      "title": "Small-business spotlight: Sandwich City, Crown Point",
+      "source": "The Times of Northwest Indiana",
+      "url": "http://www.nwitimes.com/business/local/small-business-spotlight-sandwich-city-crown-point/article_bdbeb878-2fe6-5230-b6ce-dea403426dd9.html"
+    },
+    {
+      "title": "Sandwich City on Yelp",
+      "source": "Yelp",
+      "url": "http://www.yelp.com/biz/sandwich-city-crown-point"
+    }
+  ],
+  "gallery": [
+    {
+      "photo": "photos/news-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "photos/news-2.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "photos/news-3.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "photos/news-4.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "photos/news-5.jpg",
+      "caption": ""
+    }
+  ]
+}

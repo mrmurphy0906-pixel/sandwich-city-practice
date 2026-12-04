@@ -1,0 +1,286 @@
+{
+  "categories": [
+    {
+      "id": "cold",
+      "title": "Specialty sandwiches",
+      "note": "",
+      "items": [
+        {
+          "name": "The Sicily",
+          "price": "$7.99",
+          "description": "Fresh mozzarella, spinach, roasted red peppers, tomatoes & City Sauce",
+          "photo": "photos/the-sicily.jpg",
+          "home": true,
+          "featured": true
+        },
+        {
+          "name": "The Chicago",
+          "price": "$7.99",
+          "description": "Bacon, lettuce, tomato & mayo",
+          "photo": "photos/the-chicago.jpg",
+          "home": true
+        },
+        {
+          "name": "The New Yorker",
+          "price": "$7.99",
+          "description": "Piled-high thin-sliced corned beef with mustard on fresh rye (full size +$3.00)",
+          "photo": "photos/the-new-yorker.jpg",
+          "home": true,
+          "featured": true
+        },
+        {
+          "name": "The Berlin",
+          "price": "$7.99",
+          "description": "Smoked turkey, bacon, cheddar, mayo, lettuce & tomatoes on a fresh pretzel bun",
+          "photo": "photos/the-berlin.jpg",
+          "home": true
+        },
+        {
+          "name": "The Indy",
+          "price": "$7.99",
+          "description": "Roast beef, bacon, cheddar, garlic mayo, lettuce & tomatoes",
+          "photo": "photos/the-indy.jpg",
+          "home": true,
+          "featured": true
+        },
+        {
+          "name": "The Washington D.C.",
+          "price": "$7.99",
+          "description": "Ham, turkey, American cheese, garlic mayo, spinach & onions on a pretzel bun",
+          "photo": "photos/the-washington-d-c.jpg",
+          "home": true
+        },
+        {
+          "name": "The Palermo",
+          "price": "$7.99",
+          "description": "Ham, Genoa salami, pepperoni, provolone, City Sauce, lettuce, tomato & onion",
+          "photo": "photos/the-palermo.jpg",
+          "home": true
+        },
+        {
+          "name": "The Vegas",
+          "price": "$7.99",
+          "description": "Sliced deli chicken breast, Swiss, garlic mayo, spinach, tomatoes & onions",
+          "photo": "photos/the-vegas.jpg",
+          "home": true
+        },
+        {
+          "name": "The Crown Point",
+          "price": "$7.99",
+          "description": "Roast beef, smoked turkey, Swiss, lettuce, tomatoes, mayo & City Sauce",
+          "photo": "photos/the-crown-point.jpg",
+          "home": true,
+          "featured": true
+        },
+        {
+          "name": "The Warsaw",
+          "price": "$7.99",
+          "description": "Polish ham, American cheese, lettuce, tomatoes & mayo",
+          "photo": "photos/the-warsaw.jpg",
+          "home": true
+        },
+        {
+          "name": "The Athens",
+          "price": "$7.99",
+          "description": "Ham, salami, feta, mild banana peppers, tomatoes, onions & City Sauce",
+          "photo": "photos/the-athens.jpg",
+          "home": false
+        },
+        {
+          "name": "The Rome",
+          "price": "$7.99",
+          "description": "Mortadella, hot capicola, Genoa salami, provolone, lettuce, tomatoes & City Sauce",
+          "photo": "photos/the-rome.jpg",
+          "home": false
+        },
+        {
+          "name": "The Wakefield",
+          "price": "$7.99",
+          "description": "Homemade chicken salad with toasted almonds, lettuce & tomatoes",
+          "photo": "photos/the-wakefield.jpg",
+          "home": false
+        },
+        {
+          "name": "The Saratoga",
+          "price": "$7.99",
+          "description": "Polish ham, smoked turkey, bacon, garlic mayo, provolone, lettuce & tomatoes",
+          "photo": "photos/the-saratoga.jpg",
+          "home": false
+        },
+        {
+          "name": "The Austin",
+          "price": "$7.99",
+          "description": "Double deli-style chicken breast, provolone, BBQ sauce, onions & mild banana peppers",
+          "photo": "photos/the-austin.jpg",
+          "home": false
+        },
+        {
+          "name": "The Phoenix",
+          "price": "$7.99",
+          "description": "Deli-style chicken breast, bacon, provolone, garlic mayo, lettuce, tomatoes & onions",
+          "photo": "photos/the-phoenix.jpg",
+          "home": false
+        },
+        {
+          "name": "The San Diego",
+          "price": "$7.99",
+          "description": "Deli-style chicken breast, Swiss, mayo, lettuce, tomatoes & onions on a pretzel bun",
+          "photo": "photos/the-san-diego.jpg",
+          "home": false
+        },
+        {
+          "name": "The Dallas",
+          "price": "$7.99",
+          "description": "Double deli-style roast beef, provolone, BBQ sauce, onions & mild banana peppers",
+          "photo": "photos/the-dallas.jpg",
+          "home": false
+        },
+        {
+          "name": "The DeParma",
+          "price": "$9.49",
+          "description": "Thin-sliced prosciutto, fresh mozzarella, spinach, roasted red peppers & City Sauce",
+          "photo": "photos/the-deparma.jpg",
+          "home": false
+        },
+        {
+          "name": "The Venice",
+          "price": "$9.49",
+          "description": "Prosciutto, mortadella, salami, Italian dressing, provolone, lettuce, tomatoes & onion",
+          "photo": "photos/the-venice.jpg",
+          "home": false
+        }
+      ],
+      "short": "Specialty"
+    },
+    {
+      "id": "hot",
+      "title": "Hot sandwiches & paninis",
+      "note": "",
+      "items": [
+        {
+          "name": "The Windy City",
+          "price": "$7.99",
+          "description": "Hot Italian beef on a toasted French roll with pepperoncini, banana peppers or hot giardiniera (add provolone +50¢)",
+          "photo": "photos/the-windy-city.jpg",
+          "home": true
+        },
+        {
+          "name": "The Houston",
+          "price": "$7.99",
+          "description": "Italian beef on a toasted French roll with BBQ sauce, provolone & red onions",
+          "photo": "photos/the-houston.jpg",
+          "home": true
+        },
+        {
+          "name": "The Gary, IN (Millworker)",
+          "price": "$7.99",
+          "description": "Double roast beef, American cheese, mayo, lettuce, tomatoes & onions, grilled on rye",
+          "photo": "photos/the-gary-in-millworker.jpg",
+          "home": true,
+          "featured": true
+        },
+        {
+          "name": "The Jersey Panini",
+          "price": "$7.99",
+          "description": "Genoa salami, hot capicola, pepperoni, provolone, City Sauce, lettuce & tomato",
+          "photo": "photos/the-jersey-panini.jpg",
+          "home": true
+        },
+        {
+          "name": "The Omaha",
+          "price": "$7.99",
+          "description": "Thin-sliced corned beef, Swiss, sauerkraut & Thousand Island on rye",
+          "photo": "photos/the-omaha.jpg",
+          "home": true
+        },
+        {
+          "name": "The Philly Panini",
+          "price": "$7.99",
+          "description": "Double roast beef, provolone, red onions, banana peppers & garlic mayo",
+          "photo": "photos/the-philly-panini.jpg",
+          "home": true
+        },
+        {
+          "name": "The Alpine Valley",
+          "price": "$4.99",
+          "description": "Grilled American & cheddar on Texas toast. With a bowl of soup: $7.99",
+          "photo": "photos/the-alpine-valley.jpg",
+          "home": false
+        }
+      ],
+      "short": "Hot & paninis"
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "note": "Dressings: Greek, ranch, French, honey mustard, Thousand Island.",
+      "items": [
+        {
+          "name": "Greek",
+          "price": "$7.99",
+          "description": "Tomatoes, cucumbers, onion, pepperoncini, feta, olives, oregano & mild banana peppers",
+          "photo": "photos/greek.jpg",
+          "home": true
+        },
+        {
+          "name": "Chef",
+          "price": "$7.99",
+          "description": "Smoked turkey, Polish ham, cheddar & Swiss, egg, tomatoes & cucumbers",
+          "photo": "photos/chef.jpg",
+          "home": true
+        },
+        {
+          "name": "Chicken Caesar",
+          "price": "$7.99",
+          "description": "Romaine lettuce, grilled chicken, parmesan, croutons & Caesar dressing",
+          "photo": "",
+          "home": true
+        },
+        {
+          "name": "House",
+          "price": "$5.99",
+          "description": "Tomatoes, cucumbers, onion & pepperoncini",
+          "photo": "photos/house.jpg",
+          "home": true
+        }
+      ],
+      "short": "Salads"
+    },
+    {
+      "id": "soups",
+      "title": "Soups & sides",
+      "note": "",
+      "items": [
+        {
+          "name": "Soup of the day",
+          "price": "$3.99 / bowl",
+          "description": "Served Daily",
+          "photo": "photos/soup-of-the-day.jpg",
+          "home": true
+        },
+        {
+          "name": "Chili",
+          "price": "$4.50",
+          "description": "",
+          "photo": "",
+          "home": true
+        },
+        {
+          "name": "Quart of soup",
+          "price": "$8.99",
+          "description": "",
+          "photo": "",
+          "home": false
+        },
+        {
+          "name": "Sides",
+          "price": "$1.99",
+          "description": "Potato salad, macaroni salad, coleslaw, Greek pasta salad",
+          "photo": "",
+          "home": false
+        }
+      ],
+      "short": "Soups & sides"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+Section,Item,Price,Description,Photo,Show on home page (Y),Show in home photo strip (Y)
+Specialty sandwiches,The Sicily,$7.99,"Fresh mozzarella, spinach, roasted red peppers, tomatoes & City Sauce",the-sicily.jpg,Y,Y
+Specialty sandwiches,The Chicago,$7.99,"Bacon, lettuce, tomato & mayo",the-chicago.jpg,Y,
+Specialty sandwiches,The New Yorker,$7.99,Piled-high thin-sliced corned beef with mustard on fresh rye (full size +$3.00),the-new-yorker.jpg,Y,Y
+Specialty sandwiches,The Berlin,$7.99,"Smoked turkey, bacon, cheddar, mayo, lettuce & tomatoes on a fresh pretzel bun",the-berlin.jpg,Y,
+Specialty sandwiches,The Indy,$7.99,"Roast beef, bacon, cheddar, garlic mayo, lettuce & tomatoes",the-indy.jpg,Y,Y
+Specialty sandwiches,The Washington D.C.,$7.99,"Ham, turkey, American cheese, garlic mayo, spinach & onions on a pretzel bun",the-washington-d-c.jpg,Y,
+Specialty sandwiches,The Palermo,$7.99,"Ham, Genoa salami, pepperoni, provolone, City Sauce, lettuce, tomato & onion",the-palermo.jpg,Y,
+Specialty sandwiches,The Vegas,$7.99,"Sliced deli chicken breast, Swiss, garlic mayo, spinach, tomatoes & onions",the-vegas.jpg,Y,
+Specialty sandwiches,The Crown Point,$7.99,"Roast beef, smoked turkey, Swiss, lettuce, tomatoes, mayo & City Sauce",the-crown-point.jpg,Y,Y
+Specialty sandwiches,The Warsaw,$7.99,"Polish ham, American cheese, lettuce, tomatoes & mayo",the-warsaw.jpg,Y,
+Specialty sandwiches,The Athens,$7.99,"Ham, salami, feta, mild banana peppers, tomatoes, onions & City Sauce",the-athens.jpg,,
+Specialty sandwiches,The Rome,$7.99,"Mortadella, hot capicola, Genoa salami, provolone, lettuce, tomatoes & City Sauce",the-rome.jpg,,
+Specialty sandwiches,The Wakefield,$7.99,"Homemade chicken salad with toasted almonds, lettuce & tomatoes",the-wakefield.jpg,,
+Specialty sandwiches,The Saratoga,$7.99,"Polish ham, smoked turkey, bacon, garlic mayo, provolone, lettuce & tomatoes",the-saratoga.jpg,,
+Specialty sandwiches,The Austin,$7.99,"Double deli-style chicken breast, provolone, BBQ sauce, onions & mild banana peppers",the-austin.jpg,,
+Specialty sandwiches,The Phoenix,$7.99,"Deli-style chicken breast, bacon, provolone, garlic mayo, lettuce, tomatoes & onions",the-phoenix.jpg,,
+Specialty sandwiches,The San Diego,$7.99,"Deli-style chicken breast, Swiss, mayo, lettuce, tomatoes & onions on a pretzel bun",the-san-diego.jpg,,
+Specialty sandwiches,The Dallas,$7.99,"Double deli-style roast beef, provolone, BBQ sauce, onions & mild banana peppers",the-dallas.jpg,,
+Specialty sandwiches,The DeParma,$9.49,"Thin-sliced prosciutto, fresh mozzarella, spinach, roasted red peppers & City Sauce",the-deparma.jpg,,
+Specialty sandwiches,The Venice,$9.49,"Prosciutto, mortadella, salami, Italian dressing, provolone, lettuce, tomatoes & onion",the-venice.jpg,,
+Hot sandwiches & paninis,The Windy City,$7.99,"Hot Italian beef on a toasted French roll with pepperoncini, banana peppers or hot giardiniera (add provolone +50¢)",the-windy-city.jpg,Y,
+Hot sandwiches & paninis,The Houston,$7.99,"Italian beef on a toasted French roll with BBQ sauce, provolone & red onions",the-houston.jpg,Y,
+Hot sandwiches & paninis,"The Gary, IN (Millworker)",$7.99,"Double roast beef, American cheese, mayo, lettuce, tomatoes & onions, grilled on rye",the-gary-in-millworker.jpg,Y,Y
+Hot sandwiches & paninis,The Jersey Panini,$7.99,"Genoa salami, hot capicola, pepperoni, provolone, City Sauce, lettuce & tomato",the-jersey-panini.jpg,Y,
+Hot sandwiches & paninis,The Omaha,$7.99,"Thin-sliced corned beef, Swiss, sauerkraut & Thousand Island on rye",the-omaha.jpg,Y,
+Hot sandwiches & paninis,The Philly Panini,$7.99,"Double roast beef, provolone, red onions, banana peppers & garlic mayo",the-philly-panini.jpg,Y,
+Hot sandwiches & paninis,The Alpine Valley,$4.99,Grilled American & cheddar on Texas toast. With a bowl of soup: $7.99,the-alpine-valley.jpg,,
+Salads,Greek,$7.99,"Tomatoes, cucumbers, onion, pepperoncini, feta, olives, oregano & mild banana peppers",greek.jpg,Y,
+Salads,Chef,$7.99,"Smoked turkey, Polish ham, cheddar & Swiss, egg, tomatoes & cucumbers",chef.jpg,Y,
+Salads,Chicken Caesar,$7.99,"Romaine lettuce, grilled chicken, parmesan, croutons & Caesar dressing",,Y,
+Salads,House,$5.99,"Tomatoes, cucumbers, onion & pepperoncini",house.jpg,Y,
+Soups & sides,Soup of the day,$3.99 / bowl,Served Daily,soup-of-the-day.jpg,Y,
+Soups & sides,Chili,$4.50,,,Y,
+Soups & sides,Quart of soup,$8.99,,,,
+Soups & sides,Sides,$1.99,"Potato salad, macaroni salad, coleslaw, Greek pasta salad",,,
